@@ -1,41 +1,39 @@
 <h1 align="center">Hi 👋, I'm Jijnash Chowdary</h1>
-<h3 align="center">A passionate Computer Science Student from India 🇮🇳</h3>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Computer+Science+Student;Full+Stack+Developer;Frontend+%26+Backend+Enthusiast&center=true&width=500&height=45">
+</h3>
 
 ---
 
-- 🎓 Computer Science Student  
-- 🌱 Interested in **Full Stack Development**
-- 💻 I enjoy working on both **Frontend & Backend**
+### 🚀 About Me
+- 🎓 **Computer Science Student**
+- 🌱 Passionate about **Full Stack Development**
+- 💻 Love building **Frontend & Backend** applications
 - 💬 Ask me about  
   **C, C++, Java, Python, SQL, NumPy, Pandas, HTML, CSS, React, Node.js, Tailwind CSS**
-- 📫 How to reach me: **njijnash555@gmail.com**
+- 📫 Reach me at **njijnash555@gmail.com**
 
 ---
 
-### 🤝 Connect with me:
-<p align="left">
+### 🤝 Connect With Me
+<p align="center">
   <a href="https://www.linkedin.com/in/jijnash-chowdary-nidadavolu-6b62021a9" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="40" alt="LinkedIn"/>
   </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/jijnash_chowdary/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-833AB4?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" width="40" alt="Instagram"/>
   </a>
 </p>
 
 ---
 
-### 🛠 Languages and Tools:
-<p align="left">
+### 🛠 Tech Stack
+<p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,react,nodejs,tailwind,mysql" />
 </p>
 
----
 
-### 📊 GitHub Stats:
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jijnash&show_icons=true&theme=dark" />
-</p>
 
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jijnash&theme=dark" />
-</p>
+⭐ *Always curious. Always building. Always learning.*
